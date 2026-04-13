@@ -1,0 +1,10 @@
+[Unit]
+Description=Network usage tracking (by calvin)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/netusage.sh
+
+[Install]
+WantedBy=multi-user.target
